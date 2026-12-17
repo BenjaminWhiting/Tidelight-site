@@ -288,3 +288,17 @@ footer { margin-top: 100px; padding: 40px 0 56px; border-top: 1px solid var(--pl
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* ---------------------------------------------------------------- looping clips */
+video.loop {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--plum);
+  border-radius: 4px;
+  border: 1px solid var(--plum-3);
+  image-rendering: pixelated;
+}
+
+.feature { margin: 0 0 28px; }

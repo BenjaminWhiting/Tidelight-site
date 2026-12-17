@@ -41,6 +41,9 @@
 
 <section class="wrap" aria-labelledby="catch-h">
   <h2 id="catch-h" class="hand">A catch, start to finish</h2>
+  <figure class="feature">
+    <video class="loop" src="img/fishing.mp4" poster="img/fishing-poster.jpg" width="960" height="540" muted loop playsinline preload="auto" aria-label="The cat casts from the end of the dock, the water bursts as a fish bites, it reels the fish in and holds up an Abyss Lanternfish."></video>
+  </figure>
   <ol class="catch-steps">
     <li><span class="n">1</span><strong>Pick a fish.</strong><p>You can see them glowing under the water. The colour tells you what it is, the length how big.</p></li>
     <li><span class="n">2</span><strong>Cast.</strong><p>Land the bobber close to the one you want.</p></li>
@@ -76,32 +79,24 @@
   <p class="note">We're still playing with the look of the game: the colours, the light and how the world is drawn. These pictures show where it is today, and they'll change as it does.</p>
   <div class="shots">
     <figure class="shot wide">
-      <img src="img/shore.jpg" loading="lazy" width="1600" height="900" alt="Seen from above at night: a small camp with a campfire, a wooden dock with lanterns running out over dark water, and dark round shapes with pale eyes along the glowing shoreline.">
-      <figcaption>Camp on the first night. Something with pale eyes is waiting along the waterline.</figcaption>
+      <video class="loop" src="img/shore.mp4" poster="img/shore-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="The cat trotting along the glowing shoreline at night."></video>
+      <figcaption>A walk along the shore after dark.</figcaption>
     </figure>
     <figure class="shot">
-      <img src="img/strike.jpg" loading="lazy" width="1600" height="900" alt="The cat on the end of the dock with its line taut and the water splashing up round the bobber.">
-      <figcaption>The bite. The water bursts round the bobber.</figcaption>
+      <video class="loop" src="img/dusk-walk.mp4" poster="img/dusk-walk-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="The cat walking beside a river at dusk among pale-leaved trees, everything washed in pink."></video>
+      <figcaption>Following a river at dusk.</figcaption>
     </figure>
     <figure class="shot">
-      <img src="img/catch.jpg" loading="lazy" width="1600" height="900" alt="The cat holding up a fish on the dock, with a paper card showing the fish's painting, its name and its length.">
-      <figcaption>Landed. The card shows what it is and how long.</figcaption>
-    </figure>
-    <figure class="shot">
-      <img src="img/journal.jpg" loading="lazy" width="1600" height="900" alt="The journal open on a fish chapter, with painted fish and empty silhouettes for species not caught yet.">
-      <figcaption>The journal. Fish you haven't caught yet are shadows, with a hint where to look.</figcaption>
-    </figure>
-    <figure class="shot">
-      <img src="img/dusk.jpg" loading="lazy" width="1600" height="900" alt="The camp and dock at dusk, the water and land washed in pink and violet.">
-      <figcaption>The same camp at dusk, when the Rose Ray comes up.</figcaption>
+      <video class="loop" src="img/woods.mp4" poster="img/woods-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="The cat walking through the woods at night under teal-leaved trees."></video>
+      <figcaption>Into the woods.</figcaption>
     </figure>
     <figure class="shot">
       <img src="img/chop.jpg" loading="lazy" width="1600" height="900" alt="The cat with an axe beside a teal-leaved tree that is toppling over.">
       <figcaption>Timber.</figcaption>
     </figure>
     <figure class="shot">
-      <img src="img/woods.jpg" loading="lazy" width="1600" height="900" alt="Teal-leaved trees around a small pool glowing bright turquoise in the woods.">
-      <figcaption>A pool in the woods, lit from underneath.</figcaption>
+      <img src="img/journal.jpg" loading="lazy" width="1600" height="900" alt="The journal open on a fish chapter, with painted fish and empty silhouettes for species not caught yet.">
+      <figcaption>The journal. Fish you haven't caught yet are shadows, with a hint where to look.</figcaption>
     </figure>
     <figure class="shot">
       <img src="img/creator.jpg" loading="lazy" width="1600" height="900" alt="The journal page titled Who is going, with choices for name, fur, scarf, ears and eyes beside the white cat standing on a rock.">
@@ -124,5 +119,23 @@
   </div>
 </footer>
 
+<script>
+  // The clips loop like gifs: playing only while on screen, and not at all
+  // for visitors who ask for less motion (they get the controls instead).
+  (function () {
+    var clips = document.querySelectorAll("video.loop");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    clips.forEach(function (v) {
+      if (still) { v.controls = true; return; }
+      if (!("IntersectionObserver" in window)) { v.play(); return; }
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: 0.25 }).observe(v);
+    });
+  })();
+</script>
 </body>
 </html>
