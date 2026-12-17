@@ -1,0 +1,428 @@
+:root {
+  --night: #0d0714;
+  --plum: #1a0f26;
+  --plum-2: #2a1638;
+  --plum-3: #3b1f4a;
+  --mauve: #b98499;
+  --paper: #efe3c8;
+  --paper-edge: #d9c7a2;
+  --ink: #2e1c2c;
+  --ink-soft: #6a5262;
+  --margin-red: #d9938f;
+  --brass: #cc9a4d;
+  --brass-dark: #6b4721;
+  --brass-light: #f7d68c;
+  --teal: #6fe6d8;
+  --teal-deep: #2fb5ae;
+  --violet: #b088f0;
+  --coral: #e8674f;
+  --text: #f4eef6;
+  --text-dim: #c8bcd2;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: Georgia, "Palatino Linotype", "Times New Roman", serif;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+.wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.1; }
+
+.hand { font-family: "Caveat", "Ink Free", "Segoe Print", cursive; font-weight: 600; }
+
+section { padding: 88px 0 0; }
+
+h2.hand {
+  font-size: clamp(2.6rem, 6vw, 3.6rem);
+  color: var(--brass-light);
+  margin-bottom: 24px;
+}
+
+.note { color: var(--text-dim); font-size: 1rem; }
+
+/* ---------------------------------------------------------------- hero: the title screen's shore */
+.hero {
+  position: relative;
+  min-height: min(90vh, 760px);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: var(--night);
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 40%;
+  image-rendering: pixelated;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(13, 7, 20, 0.88) 0%, rgba(13, 7, 20, 0.55) 38%, rgba(13, 7, 20, 0) 65%),
+    linear-gradient(0deg, var(--night) 0%, rgba(13, 7, 20, 0) 30%);
+}
+
+.hero-inner {
+  position: relative;
+  padding-bottom: 72px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.hero h1 {
+  font-size: clamp(4.5rem, 13vw, 8.5rem);
+  line-height: 0.9;
+  color: var(--text);
+  text-shadow: 0 0 28px rgba(111, 230, 216, 0.35);
+}
+
+.hero .sub {
+  margin: 14px 0 0;
+  max-width: 30ch;
+  font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+  color: var(--text-dim);
+  font-style: italic;
+}
+
+/* The brass name plate, like the one under the astrolabe. */
+.plate {
+  position: relative;
+  min-width: 240px;
+  padding: 16px 22px 14px;
+  background: linear-gradient(180deg, #e2b866 0%, var(--brass) 55%, #a8783a 100%);
+  color: #3a240f;
+  border: 2px solid var(--brass-dark);
+  border-radius: 6px;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 200, 0.6), 0 8px 24px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.plate::before, .plate::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: var(--brass-dark);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 200, 0.4);
+}
+
+.plate::before { left: 8px; }
+.plate::after { right: 8px; }
+
+.plate-label {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.plate-big {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+
+.plate-sub { display: block; font-size: 0.9rem; margin-top: 2px; }
+
+/* ---------------------------------------------------------------- pitch */
+.pitch { padding-top: 56px; }
+
+.pitch p { max-width: 64ch; }
+
+.pitch .lead {
+  font-size: clamp(1.35rem, 2.8vw, 1.65rem);
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.pitch p + p { color: var(--text-dim); }
+
+/* ---------------------------------------------------------------- a catch, step by step */
+.catch-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+  border-left: 1px solid var(--plum-3);
+}
+
+.catch-steps li {
+  padding: 4px 24px 28px;
+  border-right: 1px solid var(--plum-3);
+}
+
+.catch-steps .n {
+  display: block;
+  font-family: "Caveat", "Ink Free", cursive;
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--teal);
+  text-shadow: 0 0 14px rgba(111, 230, 216, 0.5);
+}
+
+.catch-steps strong { display: block; margin: 6px 0 4px; color: var(--brass-light); }
+
+.catch-steps p { margin: 0; color: var(--text-dim); font-size: 1.02rem; }
+
+/* ---------------------------------------------------------------- the journal: fish plates on paper */
+.journal {
+  position: relative;
+  margin-top: 8px;
+  padding: 44px 40px 40px 72px;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 4px;
+  box-shadow: 0 0 0 8px #3a2416, 0 0 0 10px #1c0f08, 0 22px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* The red margin rule down the page. */
+.journal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 44px;
+  width: 2px;
+  background: var(--margin-red);
+  opacity: 0.7;
+}
+
+.chapter + .chapter { margin-top: 44px; }
+
+.chapter h3 {
+  font-family: "Caveat", "Ink Free", cursive;
+  font-size: 2.3rem;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--paper-edge);
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.chapter > p { margin: 0 0 18px; color: var(--ink-soft); font-size: 1rem; font-style: italic; }
+
+.plates {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 26px 30px;
+}
+
+.plates li { display: flex; flex-direction: column; }
+
+.plates img {
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  object-fit: contain;
+}
+
+.plates .wide img { aspect-ratio: 8 / 5; }
+
+.plates h4 {
+  margin: 6px 0 0;
+  font-size: 1.12rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.plates h4 span {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.plates p { margin: 4px 0 0; font-size: 0.95rem; line-height: 1.5; color: var(--ink-soft); }
+
+.when {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 1px 9px;
+  border: 1px solid currentColor;
+  border-radius: 10px;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  align-self: flex-start;
+}
+
+.when.night { color: #4a3aa0; }
+.when.dusk { color: #b8323a; }
+
+/* ---------------------------------------------------------------- field notes: what's in it */
+.notes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.notes li {
+  padding: 22px 24px 20px;
+  background: var(--plum);
+  border: 1px solid var(--plum-3);
+  border-radius: 6px;
+}
+
+.notes h3 {
+  font-size: 1.2rem;
+  color: var(--brass-light);
+  margin-bottom: 6px;
+}
+
+.notes h3::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 10px 2px 0;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 10px var(--teal);
+}
+
+.notes p { margin: 0; color: var(--text-dim); font-size: 1.02rem; }
+
+/* ---------------------------------------------------------------- gallery */
+.shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.shot { margin: 0; }
+
+.shot.wide { grid-column: 1 / -1; }
+
+.shot img {
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid var(--plum-3);
+  image-rendering: pixelated;
+}
+
+.shot figcaption { margin-top: 8px; font-size: 0.98rem; color: var(--text-dim); font-style: italic; }
+
+/* ---------------------------------------------------------------- where it's at */
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+
+.status-card {
+  padding: 26px 28px 24px;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 4px;
+  box-shadow: 0 0 0 6px #3a2416, 0 14px 30px rgba(0, 0, 0, 0.5);
+}
+
+.status-card h3 {
+  font-family: "Caveat", "Ink Free", cursive;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.status-card ul { list-style: none; margin: 0; padding: 0; }
+
+.status-card li {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--paper-edge);
+  font-size: 1.02rem;
+}
+
+.status-card li:last-child { border-bottom: 0; }
+
+.status-card li::before { flex: none; width: 1.2em; color: var(--teal-deep); font-weight: 700; }
+
+.status-card.in li::before { content: "✓"; }
+
+.status-card.next li::before { content: "~"; color: var(--brass-dark); }
+
+.closing { margin-top: 30px; max-width: 64ch; }
+
+/* ---------------------------------------------------------------- footer */
+footer { margin-top: 100px; padding: 40px 0 56px; border-top: 1px solid var(--plum-2); }
+
+.foot p { margin: 0 0 6px; color: var(--text-dim); font-size: 0.98rem; }
+
+.foot .sign {
+  font-family: "Caveat", "Ink Free", cursive;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.foot .small { font-size: 0.85rem; opacity: 0.8; }
+
+/* ---------------------------------------------------------------- small screens */
+@media (max-width: 960px) {
+  .catch-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .wrap { padding-left: 16px; padding-right: 16px; }
+  section { padding-top: 64px; }
+  .hero { align-items: flex-end; }
+  .hero-img { object-position: 78% 40%; }
+  .hero-shade {
+    background: linear-gradient(0deg, var(--night) 0%, rgba(13, 7, 20, 0.75) 45%, rgba(13, 7, 20, 0.1) 100%);
+  }
+  .hero-inner { padding-bottom: 40px; }
+  .plate { width: 100%; }
+  .journal { padding: 32px 18px 28px 34px; }
+  .journal::before { left: 20px; }
+  .shots { grid-template-columns: 1fr; }
+  .catch-steps { grid-template-columns: 1fr; border-left: 0; }
+  .catch-steps li { border-right: 0; border-top: 1px solid var(--plum-3); padding: 14px 0 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
