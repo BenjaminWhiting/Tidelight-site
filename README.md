@@ -2,7 +2,7 @@
 
 The public page for **Tidelight**, a cozy night-time fishing game on a glowing shore that grows from a seed.
 
-Live at https://benjaminwhiting.github.io/tidelight-site/
+Live at https://benjaminwhiting.github.io/Tidelight-site/
 
 This repository holds only the website: one HTML page, one stylesheet and the pictures. The game itself is developed in a separate, private repository.
 
