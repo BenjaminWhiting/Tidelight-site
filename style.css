@@ -229,42 +229,6 @@ h2.hand {
 .when.night { color: #4a3aa0; }
 .when.dusk { color: #b8323a; }
 
-/* ---------------------------------------------------------------- field notes: what's in it */
-.notes {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 18px;
-}
-
-.notes li {
-  padding: 22px 24px 20px;
-  background: var(--plum);
-  border: 1px solid var(--plum-3);
-  border-radius: 6px;
-}
-
-.notes h3 {
-  font-size: 1.2rem;
-  color: var(--brass-light);
-  margin-bottom: 6px;
-}
-
-.notes h3::before {
-  content: "";
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  margin: 0 10px 2px 0;
-  border-radius: 50%;
-  background: var(--teal);
-  box-shadow: 0 0 10px var(--teal);
-}
-
-.notes p { margin: 0; color: var(--text-dim); font-size: 1.02rem; }
-
 /* ---------------------------------------------------------------- gallery */
 .shots {
   display: grid;
