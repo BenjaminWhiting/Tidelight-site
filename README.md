@@ -1,18 +1,17 @@
 # Tidelight: the website
 
-The public page for **Tidelight**, a cozy night-time fishing game on a glowing shore that grows from a seed.
+The public page for **Tidelight**, a cozy fishing game about cats, a lighthouse, and the things that live under the water.
 
 Live at https://benjaminwhiting.github.io/Tidelight-site/
 
-This repository holds only the website: one HTML page, one stylesheet and the pictures. The game itself is developed in a separate, private repository.
-
 ## Editing
 
-There is no build step. Open `index.html` in a browser to preview, and push to `main` to publish: GitHub Pages serves the repository root.
+There is no build step. Open `index.html` in a browser to preview. What reaches `main` is published: GitHub Pages serves the repository root.
 
 - `index.html`: the page.
 - `style.css`: the look, taken from the game's journal, brass fittings and night palette.
-- `img/`: screenshots captured from the game, resized for the web; `img/fish/` holds the journal's fish plates.
+- `img/`: pictures and short clips from the game, made for the web. `img/fish/` holds the journal's fish plates, `img/items/` the things you can make. Each clip has a poster beside it.
+- `img/card.jpg`: what shows when somebody shares the link, 1200 by 630.
 
 ## Rights
 
