@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tidelight</title>
-<meta name="description" content="A cozy fishing game for the hours after dark. Cast for fifteen kinds of glowing fish, fill your journal, and keep a lantern close.">
+<meta name="description" content="A cozy fishing game about cats, a lighthouse, and the things that live under the water. For one to four players.">
+<link rel="canonical" href="https://benjaminwhiting.github.io/Tidelight-site/">
 <meta property="og:title" content="Tidelight">
-<meta property="og:description" content="A cozy fishing game for the hours after dark.">
+<meta property="og:description" content="A cozy fishing game about cats, a lighthouse, and the things that live under the water.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://benjaminwhiting.github.io/Tidelight-site/">
 <meta property="og:image" content="https://benjaminwhiting.github.io/Tidelight-site/img/card.jpg">
+<meta property="og:image:alt" content="A striped lighthouse at dusk, its beam falling across a purple island, with the word Tidelight.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d0714">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230d0714'/%3E%3Ccircle cx='10.5' cy='5' r='2.6' fill='%23fff8dc'/%3E%3Cpath d='M2 11.5c2-1.2 4-1.2 6 0s4 1.2 6 0' stroke='%236fe6d8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -20,13 +23,14 @@
 <body>
 
 <header class="hero">
-  <img class="hero-img" src="img/hero.jpg" alt="A white cat in a red scarf fishing from a rock under a huge pale moon, its line running down to a glowing shoreline on a dark lake." width="1600" height="900">
+  <img class="hero-img" src="img/hero.webp" alt="A striped lighthouse on a purple island at dusk. A small white cat in a red scarf stands at its foot, and the beam falls away over the trees." width="1920" height="1080" fetchpriority="high">
   <div class="hero-shade" aria-hidden="true"></div>
 
   <div class="wrap hero-inner">
     <div>
       <h1 class="hand">Tidelight</h1>
-      <p class="sub">A cozy fishing game for the hours after dark</p>
+      <p class="sub">A cozy fishing game about cats, a lighthouse, and the things that live under the water</p>
+      <p class="for">For one to four players</p>
     </div>
   </div>
 </header>
@@ -34,78 +38,165 @@
 <main>
 
 <section class="pitch wrap">
-  <p class="lead">You're a small white cat in a red scarf, with a rod, an axe, a lantern and a journal, on a shore nobody has mapped.</p>
-  <p>At night the water wakes up. The shoreline glows, and the fish show as streaks of light under the surface. You pick one, cast beside it and wait for the bobber to tell you what's happening down there.</p>
-  <p>Everything you land goes in your journal, with a painting and a line of lore that hints where the next one is hiding. And while you're fishing, things in the dark are watching. They don't like the lantern.</p>
+  <p class="lead">You wash up on a strange beach beside what is left of your boat.</p>
+  <p>Somewhere on the island stands a lighthouse with no light in it. Mend it, and the fog out at sea begins to lift. There are seven places behind that fog. Something is waiting in each of them, and it would like to be fed.</p>
+  <p>You're a small cat in a scarf, with a rod, an axe, a lantern and a journal. So are your friends.</p>
 </section>
 
 <section class="wrap" aria-labelledby="catch-h">
   <h2 id="catch-h" class="hand">A catch, start to finish</h2>
   <figure class="feature">
-    <video class="loop" src="img/fishing.mp4" poster="img/fishing-poster.jpg" width="960" height="540" muted loop playsinline preload="auto" aria-label="The cat casts from the end of the dock, the water bursts as a fish bites, it reels the fish in and holds up an Abyss Lanternfish."></video>
+    <video class="loop" src="img/catch.mp4" poster="img/catch-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="At night, a white cat at the end of a pier casts among glowing fish, waits, and reels in an Ember Tetra. Somebody has been watching from the water."></video>
   </figure>
-  <ol class="catch-steps">
+  <ol class="steps five">
     <li><span class="n">1</span><strong>Pick a fish.</strong><p>You can see them glowing under the water. The colour tells you what it is, the length how big.</p></li>
     <li><span class="n">2</span><strong>Cast.</strong><p>Land the bobber close to the one you want.</p></li>
     <li><span class="n">3</span><strong>Wait.</strong><p>A few nibbles first. Strike too soon and it's gone. Then the bobber goes under and the water bursts.</p></li>
     <li><span class="n">4</span><strong>Reel it in.</strong><p>Some fish bolt, some zigzag, some sulk on the bottom. Pull too hard and the line snaps.</p></li>
-    <li><span class="n">5</span><strong>Hold it up.</strong><p>See what you caught and how big it is. New kinds and new records go in the journal.</p></li>
+    <li><span class="n">5</span><strong>Hold it up.</strong><p>New kinds and new records go in the journal. Whoever has the night's biggest wears a paper crown, until somebody lands a bigger one.</p></li>
   </ol>
+</section>
+
+<section class="wrap" aria-labelledby="sea-h">
+  <h2 id="sea-h" class="hand">Put to sea</h2>
+  <figure class="feature">
+    <img src="img/whale.webp" loading="lazy" width="1600" height="900" alt="A small sailboat at sunset beside the back of something enormous, with one lit window in it.">
+    <figcaption>Not everything out there is hungry.</figcaption>
+  </figure>
+  <div class="columns">
+    <p>Lay a pier wherever you like. Build a raft, a rowboat or a sailboat, and take your friends aboard. If you want to fish where there's no shore at all, float a deck out on open water and put a lamp on it.</p>
+    <p>There are small islands to stop at, streams that carry you, letters in bottles, and boats that come alongside to trade. They take fish. They don't say what for.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="places-h">
+  <h2 id="places-h" class="hand">Seven places in the fog</h2>
+  <p class="note">Every world has all seven, never in the same order.</p>
+  <div class="places">
+    <figure><img src="img/city.webp" loading="lazy" width="1280" height="720" alt="A sailboat between green stone terraces and leaning pillars, in dark water.">
+      <figcaption><b class="hand">The Low Steps</b> A city that went down in one piece.</figcaption></figure>
+    <figure><img src="img/village.webp" loading="lazy" width="1280" height="720" alt="Houses on a small island at night, their neighbours up to the roof in the sea.">
+      <figcaption><b class="hand">Evensong</b> A village the sea came up through.</figcaption></figure>
+    <figure><img src="img/marsh.webp" loading="lazy" width="1280" height="720" alt="A small boat among tall trees that stand in still green water.">
+      <figcaption><b class="hand">The Hush</b> A marsh without a sound.</figcaption></figure>
+    <figure><img src="img/ropewalk.webp" loading="lazy" width="1280" height="720" alt="Old ships tied to one another with great ropes, at night.">
+      <figcaption><b class="hand">Ropewalk</b> Ships tied one to the next.</figcaption></figure>
+    <figure><img src="img/reef.webp" loading="lazy" width="1280" height="720" alt="A sailboat in clear, shallow water by day, among bright coral and an island with stone heads on it.">
+      <figcaption><b class="hand">The Carved Shallows</b> A reef cut into faces.</figcaption></figure>
+    <figure><img src="img/windgates.webp" loading="lazy" width="1280" height="720" alt="Striped cliffs and a long bridge of rock at dusk, with a small sailboat beside them.">
+      <figcaption><b class="hand">The Windgates</b> Cliffs with a wind that goes round.</figcaption></figure>
+    <figure class="last"><img src="img/ice.webp" loading="lazy" width="1280" height="720" alt="A town of steep roofs in the snow, up to its eaves in ice, beside a dark sea.">
+      <figcaption><b class="hand">Last Light</b> A town in the ice up to its eaves.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="horrors-h">
+  <h2 id="horrors-h" class="hand">Small fish are bait</h2>
+  <figure class="feature">
+    <video class="loop" src="img/boss.mp4" poster="img/boss-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="At night, something with many eyes and many arms rises beside a small sailboat. Wooden signs say when to pull, when to let go, and when to sail out of the ring on the water."></video>
+  </figure>
+  <ol class="steps">
+    <li><span class="n">1</span><strong>Feed the wrong thing.</strong><p>Sail to where the water turns slowly over itself. Throw in what it likes.</p></li>
+    <li><span class="n">2</span><strong>Hold on. Let go.</strong><p>Pull while it's calm. When the line strains or it dives, don't.</p></li>
+    <li><span class="n">3</span><strong>Mind the rings.</strong><p>They show where it's about to be. Three blows and you're swimming.</p></li>
+    <li><span class="n">4</span><strong>Bring back the light.</strong><p>Each one leaves an ember. Carry it home to the lamp to open the next stretch of sea. You won't be alone on the way.</p></li>
+  </ol>
+  <div class="answers">
+    <p>There are seven of them, and each fights in its own way. Each also has one thing it can't stand. You can make it at a workbench, once you know what it is.</p>
+    <ul>
+      <li><img src="img/items/salts.webp" loading="lazy" width="160" height="160" alt=""><span>Smelling salts</span></li>
+      <li><img src="img/items/pipe.webp" loading="lazy" width="160" height="160" alt=""><span>A pitch pipe</span></li>
+      <li><img src="img/items/snuffer.webp" loading="lazy" width="160" height="160" alt=""><span>A lamp snuffer</span></li>
+      <li><img src="img/items/mouse.webp" loading="lazy" width="160" height="160" alt=""><span>A clockwork mouse</span></li>
+      <li><img src="img/items/spike.webp" loading="lazy" width="160" height="160" alt=""><span>A marlinspike</span></li>
+      <li><img src="img/items/knife.webp" loading="lazy" width="160" height="160" alt=""><span>An oyster knife</span></li>
+      <li><img src="img/items/oil.webp" loading="lazy" width="160" height="160" alt=""><span>Storm oil</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="friends-h">
+  <h2 id="friends-h" class="hand">Bring friends</h2>
+  <figure class="feature">
+    <video class="loop" src="img/crew.mp4" poster="img/crew-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Three cats sail home at night, with the gold light of a lighthouse following them over the water."></video>
+    <figcaption>Somebody is up at the lamp.</figcaption>
+  </figure>
+  <div class="columns">
+    <p>Up to four cats share one shore. Out on the water everybody has something to do: steer, haul, bail, fend off a blow with the pole, pull a friend back in by the scarf. Whoever stays home can climb the lighthouse and lay its light on the sea for the rest.</p>
+    <p>You can also shove each other off the pier. One of you hosts on their own computer and sends an invitation. After that, your friends are back with one press. If you'd rather be alone out there, that works too.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="candle-h">
+  <h2 id="candle-h" class="hand">Keep your candle lit</h2>
+  <div class="beside">
+    <div>
+      <p>The candle is your sanity. The dark wears it down, and so does being looked at. Fire, supper, a bed and good company bring it back.</p>
+      <p>When it burns low you start to see things. Look twice. What is really there shows in the water.</p>
+    </div>
+    <figure>
+      <video class="loop" src="img/arm.mp4" poster="img/arm-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="A cat at the end of a pier at night. Dark shapes watch from the water, and a long black arm climbs onto the boards toward it."></video>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="home-h">
+  <h2 id="home-h" class="hand">Then go home</h2>
+  <div class="beside turned">
+    <div>
+      <p>Floors, walls, windows and a roof, wherever you think a house should be. A bed. A pot over the fire. Your best catch on the wall, so that visitors have to ask.</p>
+      <p>There are old cottages on the shore, too. Mend one, and somebody who has been looking for a roof will move in.</p>
+    </div>
+    <figure>
+      <img src="img/home.webp" loading="lazy" width="1280" height="720" alt="A small wooden house by the shore at dusk with its roof lifted off, a cat inside, and a fire burning in front of it.">
+    </figure>
+  </div>
 </section>
 
 <section class="wrap" aria-labelledby="journal-h">
   <h2 id="journal-h" class="hand">From the journal</h2>
-  <p class="note">A few of the fish you'll find. The rest are for you to discover.</p>
+  <p class="note">Six of the forty-five kinds of fish. The rest are for you to find.</p>
   <div class="journal">
     <ul class="plates">
       <li><img src="img/fish/moonscale_koi.webp" loading="lazy" width="480" height="300" alt="Moonscale Koi, a pale koi with long trailing fins">
-        <h4>Moonscale Koi <span>River</span></h4>
+        <h3>Moonscale Koi <span>River</span></h3>
         <p>Each scale reflects the moon slightly out of phase, so a koi turning in the shallows looks like a month going by.</p>
         <span class="when night">Night</span></li>
       <li><img src="img/fish/rose_ray.webp" loading="lazy" width="480" height="300" alt="Rose Ray, a pink ray with wide wings">
-        <h4>Rose Ray <span>Open water</span></h4>
-        <p>Glides just under the surface at dusk, pink wings spread. The lake looks like it is blushing.</p>
+        <h3>Rose Ray <span>Open water</span></h3>
+        <p>Glides just under the surface at dusk, pink wings spread. The sea looks like it is blushing.</p>
         <span class="when dusk">Dusk</span></li>
       <li><img src="img/fish/hollow_angler.webp" loading="lazy" width="480" height="300" alt="Hollow Angler, a dark anglerfish with a glowing lure">
-        <h4>Hollow Angler <span>The deep</span></h4>
+        <h3>Hollow Angler <span>The deep</span></h3>
         <p>Carries its own lantern on a stalk. Some nights its light drifts up near the dock, and the dock lanterns dim a little in reply.</p>
         <span class="when night">Night</span></li>
+      <li><img src="img/fish/held_breath.webp" loading="lazy" width="480" height="300" alt="Held Breath, a long, thin, very pale fish">
+        <h3>Held Breath <span>The Hush</span></h3>
+        <p>Has not let out a bubble since it came here. It is waiting for something to go away, and has gone rather pale. Nobody has had the heart to tell it how long it has been.</p>
+        <span class="when night">Night</span></li>
+      <li><img src="img/fish/stowaway_sole.webp" loading="lazy" width="480" height="300" alt="Stowaway Sole, a flat brown fish striped like planks">
+        <h3>Stowaway Sole <span>Ropewalk</span></h3>
+        <p>Came out here in somebody's hold and has never paid for the trip. When a larger fish swims by it lies down flat and is a plank.</p>
+        <span class="when any">Any hour</span></li>
+      <li><img src="img/fish/paper_flyingfish.webp" loading="lazy" width="480" height="300" alt="Paper Flyingfish, a slim blue fish with fins like folded paper">
+        <h3>Paper Flyingfish <span>Open water</span></h3>
+        <p>Folded rather than grown. When the water wrinkles it goes up to read the wind, and is mostly back before the end of the sentence.</p>
+        <span class="when any">In a breeze</span></li>
     </ul>
   </div>
 </section>
 
 <section class="wrap" aria-labelledby="gallery-h">
   <h2 id="gallery-h" class="hand">From the game</h2>
-  <p class="note">We're still playing with the look of the game: the colours, the light and how the world is drawn. These pictures show where it is today, and they'll change as it does.</p>
   <div class="shots">
-    <figure class="shot wide">
-      <video class="loop" src="img/shore.mp4" poster="img/shore-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="The cat trotting along the glowing shoreline at night."></video>
-      <figcaption>A walk along the shore after dark.</figcaption>
-    </figure>
-    <figure class="shot">
-      <video class="loop" src="img/dusk-walk.mp4" poster="img/dusk-walk-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="The cat walking beside a river at dusk among pale-leaved trees, everything washed in pink."></video>
-      <figcaption>Following a river at dusk.</figcaption>
-    </figure>
-    <figure class="shot">
-      <video class="loop" src="img/woods.mp4" poster="img/woods-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="The cat walking through the woods at night under teal-leaved trees."></video>
-      <figcaption>Into the woods.</figcaption>
-    </figure>
-    <figure class="shot">
-      <img src="img/chop.jpg" loading="lazy" width="1600" height="900" alt="The cat with an axe beside a teal-leaved tree that is toppling over.">
-      <figcaption>Timber.</figcaption>
-    </figure>
-    <figure class="shot">
-      <img src="img/journal.jpg" loading="lazy" width="1600" height="900" alt="The journal open on a fish chapter, with painted fish and empty silhouettes for species not caught yet.">
-      <figcaption>The journal. Fish you haven't caught yet are shadows, with a hint where to look.</figcaption>
-    </figure>
-    <figure class="shot">
-      <img src="img/creator.jpg" loading="lazy" width="1600" height="900" alt="The journal page titled Who is going, with choices for name, fur, scarf, ears and eyes beside the white cat standing on a rock.">
-      <figcaption>Choosing who goes.</figcaption>
-    </figure>
-    <figure class="shot">
-      <img src="img/map.jpg" loading="lazy" width="1600" height="900" alt="The journal page for a shore named Salt Shallows, with a round painted map of land and water and a button for another shore.">
-      <figcaption>Salt Shallows, one of many shores to start on.</figcaption>
-    </figure>
+    <figure class="shot"><img src="img/lighthouse.webp" loading="lazy" width="1280" height="720" alt="The lighthouse at night with its lamp lit, a cat at its door.">
+      <figcaption>The way back, if you kept the lamp lit.</figcaption></figure>
+    <figure class="shot"><img src="img/islet.webp" loading="lazy" width="1280" height="720" alt="One cat carries another over its head on a small island at sunset, by a hut with a red roof.">
+      <figcaption>There's always one more island, and a friend to carry round it.</figcaption></figure>
+    <figure class="shot"><img src="img/woods.webp" loading="lazy" width="1280" height="720" alt="A cat in the woods by day, among ferns, green trees and purple ones.">
+      <figcaption>The woods, while it's light.</figcaption></figure>
+    <figure class="shot"><img src="img/follower.webp" loading="lazy" width="1280" height="720" alt="A sailboat at night, with something long and many-eyed coming up behind it.">
+      <figcaption>It would like its ember back.</figcaption></figure>
   </div>
 </section>
 
@@ -114,6 +205,7 @@
 <footer>
   <div class="wrap foot">
     <p class="sign" aria-hidden="true">Tight lines.</p>
+    <p>Tidelight is still being made, and changes every week. There's nothing to download yet.</p>
     <p>© 2026, all rights reserved.</p>
     <p class="small">Titles set in Caveat, used under the SIL Open Font License.</p>
   </div>
