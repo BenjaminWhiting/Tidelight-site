@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tidelight</title>
-<meta name="description" content="A cozy fishing game about cats, a lighthouse, and the things that live under the water. For one to four players.">
+<meta name="description" content="You wash up on a strange beach beside what is left of your boat. A cozy fishing game about cats, a dark lighthouse, and the things that live under the water. For one to four players.">
 <link rel="canonical" href="https://benjaminwhiting.github.io/Tidelight-site/">
 <meta property="og:title" content="Tidelight">
 <meta property="og:description" content="A cozy fishing game about cats, a lighthouse, and the things that live under the water.">
@@ -37,32 +37,72 @@
 
 <main>
 
-<section class="pitch wrap">
-  <p class="lead">You wash up on a strange beach beside what is left of your boat.</p>
-  <p>Somewhere on the island stands a lighthouse with no light in it. Mend it, and the fog out at sea begins to lift. There are seven places behind that fog. Something is waiting in each of them, and it would like to be fed.</p>
-  <p>You're a small cat in a scarf, with a rod, an axe, a lantern and a journal. So are your friends.</p>
+<section class="story wrap" aria-labelledby="story-h">
+  <h2 id="story-h" class="kicker">The story</h2>
+  <div class="beside opening">
+    <div>
+      <p class="lead">You wash up on a strange beach beside what is left of your boat.</p>
+      <p class="after">You're a small cat in a scarf. You have a rod, an axe, a lantern, and a journal with nothing in it yet.</p>
+    </div>
+    <figure>
+      <img src="img/beach.webp" width="1280" height="720" alt="Dawn on a beach. A small white cat in a red scarf stands by a sea chest, beside the broken hull of a boat and a torn sail. A heron in a straw hat watches from the shallows.">
+    </figure>
+  </div>
+
+  <div class="beside turned beat">
+    <div>
+      <p>Up the shore stands a lighthouse with no light in it.</p>
+      <p>Nobody has been up the stairs in a long time. Mend the lamp, and the fog out at sea begins to lift.</p>
+    </div>
+    <figure>
+      <img src="img/dark-tower.webp" loading="lazy" width="1280" height="720" alt="A striped lighthouse at dusk, with no light in its lamp room and no stair up to its door. A small white cat stands at its foot, under a wooden tag that says Mend the stair.">
+    </figure>
+  </div>
+
+  <div class="beside beat">
+    <div>
+      <p>There are seven places behind that fog.</p>
+      <p>A city that went down in one piece. A village the sea came up through. A town in the ice up to its eaves. Something old is waiting under each of them, and it would like to be fed.</p>
+    </div>
+    <figure>
+      <img src="img/village.webp" loading="lazy" width="1280" height="720" alt="Houses on a small island at night, their neighbours up to the roof in the sea.">
+    </figure>
+  </div>
+
+  <div class="beside turned beat">
+    <div>
+      <p>Each of them is keeping a piece of the light.</p>
+      <p>Fish it up, if you can hold on. What it leaves behind is an ember. Carry that home to the lamp and the sea opens a little further. You won't be alone on the way.</p>
+    </div>
+    <figure>
+      <img src="img/follower.webp" loading="lazy" width="1280" height="720" alt="A sailboat at night, with something long and many-eyed coming up behind it.">
+      <figcaption>It would like its ember back.</figcaption>
+    </figure>
+  </div>
+
+  <p class="turn hand">That's the story. How you spend your evenings is up to you.</p>
+  <ul class="ways" aria-label="Ways to play">
+    <li><a href="#fish">Fish until morning</a></li>
+    <li><a href="#home">Build a home</a></li>
+    <li><a href="#sea">Sail away</a></li>
+    <li><a href="#hunt">Go after the big ones</a></li>
+    <li><a href="#dark">Keep a light burning</a></li>
+    <li><a href="#friends">Bring friends</a></li>
+  </ul>
 </section>
 
-<section class="wrap" aria-labelledby="catch-h">
-  <h2 id="catch-h" class="hand">A catch, start to finish</h2>
+<section class="wrap way" id="fish" aria-labelledby="fish-h">
+  <p class="kicker">For the patient</p>
+  <h2 id="fish-h" class="hand">Fish until morning</h2>
   <figure class="feature">
     <video class="loop" src="img/catch.mp4" poster="img/catch-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="At night, a white cat at the end of a pier casts among glowing fish, waits, and reels in an Ember Tetra. Somebody has been watching from the water."></video>
   </figure>
-  <ol class="steps five">
-    <li><span class="n">1</span><strong>Pick a fish.</strong><p>You can see them glowing under the water. The colour tells you what it is, the length how big.</p></li>
-    <li><span class="n">2</span><strong>Cast.</strong><p>Land the bobber close to the one you want.</p></li>
-    <li><span class="n">3</span><strong>Wait.</strong><p>A few nibbles first. Strike too soon and it's gone. Then the bobber goes under and the water bursts.</p></li>
-    <li><span class="n">4</span><strong>Reel it in.</strong><p>Some fish bolt, some zigzag, some sulk on the bottom. Pull too hard and the line snaps.</p></li>
-    <li><span class="n">5</span><strong>Hold it up.</strong><p>New kinds and new records go in the journal. Whoever has the night's biggest wears a paper crown, until somebody lands a bigger one.</p></li>
-  </ol>
-</section>
-
-<section class="wrap" aria-labelledby="rods-h">
-  <h2 id="rods-h" class="hand">Four ideas about fishing</h2>
-  <figure class="feature">
-    <img src="img/rods.webp" loading="lazy" width="1600" height="900" alt="Four cats fish side by side from a pier at dusk, each with a different rod. One of them is using an oar.">
-  </figure>
+  <div class="columns">
+    <p>You can see them glowing under the water. Pick one, land the bobber beside it, and wait. A few nibbles first. Strike too soon and it's gone. Then the bobber goes under, and the water bursts.</p>
+    <p>Some fish bolt, some zigzag, some sulk on the bottom. Pull too hard and the line snaps. There are forty-five kinds, each with its own water and its own hours, and a journal that would like to meet all of them.</p>
+  </div>
   <div class="answers four">
+    <p>Four rods, and four ideas about fishing. Whoever lands the night's biggest wears a paper crown, until somebody lands a bigger one.</p>
     <ul>
       <li><img src="img/items/rod.webp" loading="lazy" width="160" height="160" alt=""><strong>The fishing rod</strong><span>It was in the chest. Does best with bait on it.</span></li>
       <li><img src="img/items/reed.webp" loading="lazy" width="160" height="160" alt=""><strong>The reed</strong><span>For water so far out that nothing there has seen a hook.</span></li>
@@ -72,34 +112,36 @@
   </div>
 </section>
 
-<section class="wrap" aria-labelledby="sea-h">
-  <h2 id="sea-h" class="hand">Put to sea</h2>
+<section class="wrap way" id="home" aria-labelledby="home-h">
+  <p class="kicker">For the homebody</p>
+  <h2 id="home-h" class="hand">Build a place to come home to</h2>
+  <div class="pair">
+    <figure>
+      <img src="img/home.webp" loading="lazy" width="1280" height="720" alt="A small wooden house by the shore at dusk, open toward us, with a cat inside among a bed, lamps and two fish on the wall. A fire burns in front of it, and supper is laid on a table outside.">
+    </figure>
+    <figure>
+      <img src="img/bench.webp" loading="lazy" width="1280" height="720" alt="Two cats at a workbench by the shore, chips flying, with a tray of things to make open beside them.">
+    </figure>
+  </div>
+  <div class="columns">
+    <p>Floors, walls, windows and a roof, wherever you think a house should be. A bed. A pot over the fire. Your best catch on the wall, so that visitors have to ask.</p>
+    <p>Rods, lures, lamps and stranger things are made at a workbench, and nobody has left you one. Four planks will do. There are old cottages on the shore, too. Mend one, and somebody who has been looking for a roof will move in.</p>
+  </div>
+</section>
+
+<section class="wrap way" id="sea" aria-labelledby="sea-h">
+  <p class="kicker">For the restless</p>
+  <h2 id="sea-h" class="hand">Sail off the edge of the chart</h2>
   <figure class="feature">
     <img src="img/whale.webp" loading="lazy" width="1600" height="900" alt="A small sailboat at sunset beside the back of something enormous, with one lit window in it.">
     <figcaption>Not everything out there is hungry.</figcaption>
   </figure>
   <div class="columns">
-    <p>Lay a pier wherever you like. Build a raft, a rowboat or a sailboat, and take your friends aboard. If you want to fish where there's no shore at all, float a deck out on open water and put a lamp on it.</p>
-    <p>There are small islands to stop at, streams that carry you, letters in bottles, and boats that come alongside to trade. They take fish. They don't say what for.</p>
+    <p>Lay a pier wherever you like. Build a raft, a rowboat or a sailboat, and take your friends aboard. There are small islands to stop at, streams that carry you, letters in bottles, and boats that come alongside to trade. They take fish. They don't say what for.</p>
+    <p>The sea goes out, and comes back. Low water lays bare sandbars to walk on, pools, worms for bait, and things that were lost there by somebody else. Leave your boat on the sand, and you'll be walking her home.</p>
   </div>
-</section>
-
-<section class="wrap" aria-labelledby="tide-h">
-  <h2 id="tide-h" class="hand">The sea goes out</h2>
-  <div class="beside turned">
-    <div>
-      <p>And comes back. Low water lays bare sandbars to walk on, pools, worms for bait, and things that were lost there by somebody else.</p>
-      <p>What floats goes down with it. What stands on posts stays where it is, and looks surprised. If you leave your boat on the sand, you and your friends will have to walk her home.</p>
-    </div>
-    <figure>
-      <img src="img/low-water.webp" loading="lazy" width="1280" height="720" alt="Low water by day. A pier stands high on its posts over bare wet sand, and the floating deck at its end has gone down with the sea. A white cat looks out from it.">
-    </figure>
-  </div>
-</section>
-
-<section class="wrap" aria-labelledby="places-h">
-  <h2 id="places-h" class="hand">Seven places in the fog</h2>
-  <p class="note">Every world has all seven, never in the same order.</p>
+  <h3 class="hand">Seven places in the fog</h3>
+  <p class="note">Every sea has all seven. No two have them in the same order.</p>
   <div class="places">
     <figure><img src="img/city.webp" loading="lazy" width="1280" height="720" alt="A sailboat between green stone terraces and leaning pillars, in dark water.">
       <figcaption><b class="hand">The Low Steps</b> A city that went down in one piece.</figcaption></figure>
@@ -118,19 +160,18 @@
   </div>
 </section>
 
-<section class="wrap" aria-labelledby="horrors-h">
-  <h2 id="horrors-h" class="hand">Small fish are bait</h2>
+<section class="wrap way" id="hunt" aria-labelledby="hunt-h">
+  <p class="kicker">For the brave</p>
+  <h2 id="hunt-h" class="hand">Go after the big ones</h2>
   <figure class="feature">
     <video class="loop" src="img/boss.mp4" poster="img/boss-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="At dusk, something with many eyes and many arms rises beside a small sailboat. Wooden signs say when to pull, when to let go, and when to sail out of the ring on the water."></video>
   </figure>
-  <ol class="steps">
-    <li><span class="n">1</span><strong>Feed the wrong thing.</strong><p>Sail to where the water turns slowly over itself. Throw in what it likes.</p></li>
-    <li><span class="n">2</span><strong>Hold on. Let go.</strong><p>Pull while it's calm. When the line strains or it dives, don't.</p></li>
-    <li><span class="n">3</span><strong>Mind the rings.</strong><p>They show where it's about to be. Three blows and you're swimming.</p></li>
-    <li><span class="n">4</span><strong>Bring back the light.</strong><p>Each one leaves an ember. Carry it home to the lamp to open the next stretch of sea. You won't be alone on the way.</p></li>
-  </ol>
+  <div class="columns">
+    <p>Small fish are bait. Sail to where the water turns slowly over itself, and throw in what it likes. Then pull while it's calm, and let go when it dives.</p>
+    <p>The rings on the water show where it's about to be. Three blows and you're swimming. There are seven of them, and no two fight the same way.</p>
+  </div>
   <div class="answers">
-    <p>There are seven of them, and each fights in its own way. Each also has one thing it can't stand. You can make it at a workbench, once you know what it is.</p>
+    <p>Each of them has one thing it can't stand. You can make it at a workbench, once you've worked out what it is.</p>
     <ul>
       <li><img src="img/items/salts.webp" loading="lazy" width="160" height="160" alt=""><span>Smelling salts</span></li>
       <li><img src="img/items/pipe.webp" loading="lazy" width="160" height="160" alt=""><span>A pitch pipe</span></li>
@@ -141,14 +182,10 @@
       <li><img src="img/items/oil.webp" loading="lazy" width="160" height="160" alt=""><span>Storm oil</span></li>
     </ul>
   </div>
-</section>
-
-<section class="wrap" aria-labelledby="kept-h">
-  <h2 id="kept-h" class="hand">What they leave behind</h2>
-  <div class="beside">
+  <div class="beside beat">
     <div>
-      <p>The first three leave a piece of themselves in the water. Take it to a workbench and it becomes a line that watches itself, or a shell the dark will stop and listen to.</p>
-      <p>Or a lamp for your boat. Wherever she lies still, she's a house, with windows and a door. Now and then somebody knocks. When you turn round, there's nobody.</p>
+      <p>The first three leave a piece of themselves in the water.</p>
+      <p>Take it to a workbench and it becomes a line that watches itself, or a shell the dark will stop and listen to. Or a lamp for your boat. Wherever she lies still, she's a house, with windows and a door. Now and then somebody knocks. When you turn round, there's nobody.</p>
     </div>
     <figure>
       <img src="img/knock.webp" loading="lazy" width="1280" height="720" alt="A sailboat lies still at night. The light of windows and an open door falls on the water round it, though there is no house, and something tall and dark stands at the door.">
@@ -156,24 +193,27 @@
   </div>
 </section>
 
-<section class="wrap" aria-labelledby="friends-h">
-  <h2 id="friends-h" class="hand">Bring friends</h2>
-  <figure class="feature">
-    <video class="loop" src="img/crew.mp4" poster="img/crew-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Three cats sail home at night, with the gold light of a lighthouse following them over the water."></video>
-    <figcaption>Somebody is up at the lamp.</figcaption>
-  </figure>
-  <div class="columns">
-    <p>Up to four cats share one shore. Out on the water everybody has something to do: steer, haul, bail, fend off a blow with the pole, pull a friend back in by the scarf. Whoever stays home can climb the lighthouse and lay its light on the sea for the rest.</p>
-    <p>You can also shove each other off the pier. One of you hosts on their own computer and sends an invitation. After that, your friends are back with one press. If you'd rather be alone out there, that works too.</p>
+<section class="wrap way" id="dark" aria-labelledby="dark-h">
+  <p class="kicker">For the careful</p>
+  <h2 id="dark-h" class="hand">Keep a light burning</h2>
+  <div class="pair">
+    <figure>
+      <img src="img/cracks.webp" loading="lazy" width="1280" height="720" alt="A dark room at night. Black gaps have opened between the floorboards, and something long and sharp is climbing out of one of them beside a small white cat.">
+      <figcaption>You did shut the door.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/rim.webp" loading="lazy" width="1280" height="720" alt="Night in the woods. A cat holds up a lantern, and two flat black shapes with pale edges wait just outside its light.">
+      <figcaption>They don't like the light. They don't mind waiting, either.</figcaption>
+    </figure>
   </div>
-</section>
-
-<section class="wrap" aria-labelledby="candle-h">
-  <h2 id="candle-h" class="hand">Keep your candle lit</h2>
-  <div class="beside">
+  <div class="columns">
+    <p>The shadows here don't stay where they fall. After dark they come over the sand, up between the floorboards and out of deep water, and they collect what has been left lying about in the dark. That can be you.</p>
+    <p>Anything that burns will do: a fire, a torch stuck in the end of a pier, the lamp on your boat, a friend with a lantern held up. If they have you all the same, you'll wake up next morning somewhere else, with lighter pockets.</p>
+  </div>
+  <div class="beside beat">
     <div>
-      <p>The candle is your sanity. The dark wears it down, and so does being looked at. Fire, supper, a bed and good company bring it back.</p>
-      <p>When it burns low you start to see things. Look twice. What is really there shows in the water.</p>
+      <p>The candle is your sanity. The dark wears it down, and so does being looked at.</p>
+      <p>Fire, supper, a bed and good company bring it back. When it burns low you start to see things. Look twice. What is really there shows in the water.</p>
     </div>
     <figure>
       <video class="loop" src="img/arm.mp4" poster="img/arm-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="A cat at the end of a pier at night. Dark shapes watch from the water, and a long black arm climbs onto the boards toward it."></video>
@@ -181,47 +221,16 @@
   </div>
 </section>
 
-<section class="wrap" aria-labelledby="fire-h">
-  <h2 id="fire-h" class="hand">Have a fire by nightfall</h2>
-  <div class="pair">
-    <figure>
-      <img src="img/rise.webp" loading="lazy" width="1280" height="720" alt="A beach at dusk. A cat stands with its rod, and behind it a black leathery thing has got up on its four long horns.">
-      <figcaption>It was lying there all day.</figcaption>
-    </figure>
-    <figure>
-      <img src="img/rim.webp" loading="lazy" width="1280" height="720" alt="Night in the woods. A cat stands by a campfire, and three long-legged black things wait just outside its light.">
-      <figcaption>They don't like the light. They don't mind waiting, either.</figcaption>
-    </figure>
-  </div>
+<section class="wrap way" id="friends" aria-labelledby="friends-h">
+  <p class="kicker">For the sociable</p>
+  <h2 id="friends-h" class="hand">Bring friends</h2>
+  <figure class="feature">
+    <video class="loop" src="img/crew.mp4" poster="img/crew-poster.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Three cats sail home at night, with the gold light of a lighthouse following them over the water."></video>
+    <figcaption>Somebody is up at the lamp.</figcaption>
+  </figure>
   <div class="columns">
-    <p>After dark something goes along the shore and collects what has been left lying about. If you have no fire, that's you. First you hear a call, a long way off. Then steps that stop a moment after yours do.</p>
-    <p>Light a fire, shove it, throw it a fish, or get in the boat. If it has you all the same, you'll wake up somewhere else, not far away, with a trail to follow back.</p>
-  </div>
-</section>
-
-<section class="wrap" aria-labelledby="bench-h">
-  <h2 id="bench-h" class="hand">Make it yourself</h2>
-  <div class="beside">
-    <div>
-      <p>Rods, lures, lamps and stranger things are made at a workbench, and nobody has left you one. Four planks will do.</p>
-      <p>Your cat does the work. A friend can put in what's missing, or lend a paw, or stand there and look interested.</p>
-    </div>
-    <figure>
-      <img src="img/bench.webp" loading="lazy" width="1280" height="720" alt="Two cats at a workbench by the shore, chips flying, with a tray of things to make open beside them.">
-    </figure>
-  </div>
-</section>
-
-<section class="wrap" aria-labelledby="home-h">
-  <h2 id="home-h" class="hand">Then go home</h2>
-  <div class="beside turned">
-    <div>
-      <p>Floors, walls, windows and a roof, wherever you think a house should be. A bed. A pot over the fire. Your best catch on the wall, so that visitors have to ask.</p>
-      <p>There are old cottages on the shore, too. Mend one, and somebody who has been looking for a roof will move in.</p>
-    </div>
-    <figure>
-      <img src="img/home.webp" loading="lazy" width="1280" height="720" alt="A small wooden house by the shore at dusk with its roof lifted off, a cat inside, and a fire burning in front of it.">
-    </figure>
+    <p>Up to four cats share one shore. Out on the water everybody has something to do: steer, haul, bail, fend off a blow with the pole, pull a friend back in by the scarf. Whoever stays home can climb the lighthouse and lay its light on the sea for the rest.</p>
+    <p>You can also shove each other off the pier, carry a friend about over your head, and hand them your second-best fish. If you'd rather be alone out there, that works too. Everything can be done by one cat. It's just quieter.</p>
   </div>
 </section>
 
@@ -263,12 +272,16 @@
   <div class="shots">
     <figure class="shot"><img src="img/lighthouse.webp" loading="lazy" width="1280" height="720" alt="The lighthouse at night with its lamp lit, a cat at its door.">
       <figcaption>The way back, if you kept the lamp lit.</figcaption></figure>
+    <figure class="shot"><img src="img/rods.webp" loading="lazy" width="1600" height="900" alt="Four cats fish side by side from a pier at dusk, each with a different rod. One of them is using an oar.">
+      <figcaption>Four cats, four rods. One of them is an oar.</figcaption></figure>
     <figure class="shot"><img src="img/islet.webp" loading="lazy" width="1280" height="720" alt="One cat carries another over its head on a small island at sunset, by a hut with a red roof.">
       <figcaption>There's always one more island, and a friend to carry round it.</figcaption></figure>
+    <figure class="shot"><img src="img/low-water.webp" loading="lazy" width="1280" height="720" alt="Low water by day. A pier stands high on its posts over bare wet sand, and the floating deck at its end has gone down with the sea. A white cat looks out from it.">
+      <figcaption>What stands on posts stays where it is, and looks surprised.</figcaption></figure>
     <figure class="shot"><img src="img/woods.webp" loading="lazy" width="1280" height="720" alt="A cat in the woods by day, among ferns, green trees and purple ones.">
       <figcaption>The woods, while it's light.</figcaption></figure>
-    <figure class="shot"><img src="img/follower.webp" loading="lazy" width="1280" height="720" alt="A sailboat at night, with something long and many-eyed coming up behind it.">
-      <figcaption>It would like its ember back.</figcaption></figure>
+    <figure class="shot"><img src="img/wreck.webp" loading="lazy" width="1280" height="720" alt="Dawn on a beach. A rowboat lies half built on the sand, an oar with a red rag stuck upright beside her, and a white cat stands looking at the work still to do.">
+      <figcaption>Caught alone at sea. She'll float again, a plank at a time.</figcaption></figure>
   </div>
 </section>
 
@@ -277,8 +290,6 @@
 <footer>
   <div class="wrap foot">
     <p class="sign" aria-hidden="true">Tight lines.</p>
-    <p>Tidelight is still being made, and changes every week. There's nothing to download yet.</p>
-    <p>For mouse and keyboard, or for a controller alone.</p>
     <p>© 2026, all rights reserved.</p>
     <p class="small">Titles set in Caveat, used under the SIL Open Font License.</p>
   </div>
