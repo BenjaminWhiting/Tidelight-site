@@ -59,7 +59,7 @@ h2.hand {
 
 .note { color: var(--text-dim); font-size: 1rem; }
 
-/* ---------------------------------------------------------------- hero: the lighthouse, its beam falling toward the title */
+/* ---------------------------------------------------------------- hero: the lighthouse on its headland, the title over the sea beside it */
 .hero {
   position: relative;
   min-height: min(90vh, 760px);
@@ -357,6 +357,8 @@ figcaption { margin-top: 8px; font-size: 0.98rem; color: var(--text-dim); font-s
   margin: 0 0 24px;
 }
 
+.pair.after { margin: 44px 0 0; }
+
 /* ---------------------------------------------------------------- a picture with words beside it */
 .beside {
   display: grid;
@@ -400,9 +402,9 @@ footer { margin-top: 100px; padding: 40px 0 56px; border-top: 1px solid var(--pl
   .beat { margin-top: 44px; }
   .turn { margin-top: 56px; }
   .hero { align-items: flex-end; }
-  .hero-img { object-position: 64% 30%; }
+  .hero-img { object-position: 69% 30%; }
   .hero-shade {
-    background: linear-gradient(0deg, var(--night) 0%, rgba(13, 7, 20, 0.75) 45%, rgba(13, 7, 20, 0.1) 100%);
+    background: linear-gradient(0deg, var(--night) 0%, rgba(13, 7, 20, 0.72) 36%, rgba(13, 7, 20, 0) 66%);
   }
   .hero-inner { padding-bottom: 40px; }
   .journal { padding: 32px 18px 28px 34px; }
